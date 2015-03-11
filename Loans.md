@@ -1,6 +1,6 @@
-Loans are the [WordPress Post Type](http://codex.wordpress.org/Post_Types) used to represent the borrowing of an [[Item]] from a library [[Member]].
+Loans are the [WordPress Post Type](http://codex.wordpress.org/Post_Types) used to represent the borrowing of an [[Item|Items]] from a library [[Member|Members]].
 
-Loans hold information on which Item was loaned to whom, when and by which [[Librarian]]. Additional information is added to the Loan when the Item is returned and if a [[Fine]] is incurred.
+Loans hold information on which Item was loaned to whom, when and by which [[Librarian]]. Additional information is added to the Loan when the Item is returned and if a [[Fine|Fines]] is incurred.
 
 Items on loan can be renewed, allowing them to be on loan for longer without return. Items can be renewed either a limited number of times, or indefinitely, depending on the Library's settings. If an Item reaches its renewal limit it can be returned then re-loaned or the renewal limit can be increased by a [[Library Admin]]. Renewals are treated as modifications of an existing loan, creating post meta to store each renewal. Items, Members and Fines are ignorant of any renewals of a Loan.
 

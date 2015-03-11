@@ -1,1 +1,1 @@
->The documentation is currently quite sparce
+>The documentation is currently quite sparce. Sorry about that

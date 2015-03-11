@@ -8,4 +8,4 @@ Owing to both the purpose of WordPress and the nature of this plugin I would not
 
 ### How it works
 
-At its heart WP-Librarian runs off four WordPress Post Types with some logic to glue them together. Items (books) can be loaned to Members (librarian patrons) creating Loans which incur Fines if returned late. There's plenty of post meta and some taxonomies involved to flesh things out but at its heart WP-Librarian consists of those four post types and their interactions.
+At its heart WP-Librarian runs off four WordPress Post Types with some logic to glue them together. [[Items]] (books) can be loaned to [[Members]] (librarian patrons) creating [[Loans]] which incur [[Fines]] if returned late. There's plenty of post meta and some taxonomies involved to flesh things out but at its heart WP-Librarian consists of those four post types and their interactions.

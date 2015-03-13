@@ -1,6 +1,6 @@
 #### Technical Docs
-##### [[Post Types]]
-[[Items]]
-[[Members]]
-[[Loans]]
-[[Fines]]
+**[[Post Types]]**  
+[[Items]]  
+[[Members]]  
+[[Loans]]  
+[[Fines]]  

@@ -1,5 +1,5 @@
-#### Technical Docs
-**[[Post Types]]**  
+#### Technical Docs  
+**[[Post Types|Post Types]]**  
 [[Items]]  
 [[Members]]  
 [[Loans]]  

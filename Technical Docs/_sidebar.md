@@ -4,3 +4,6 @@
 [[Members]]  
 [[Loans]]  
 [[Fines]]  
+**[[Taxonomies]]**  
+[[Author]]  
+[[Media Type]]  

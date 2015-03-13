@@ -1,0 +1,1 @@
+The Author [WordPress Taxonomy](http://codex.wordpress.org/Taxonomies) allows [[Librarians]] to specify the creator of an item. For books this would be the books author(s) and for a CD the artists or band behind it. Specifying an Author is optional so [[Media Types]] that have no reasonable attributable Author need not specify one.

@@ -1,0 +1,3 @@
+The Media Type [WordPress Taxonomy](http://codex.wordpress.org/Taxonomies) allows [[Librarians]] to specify what kind of media an [[Item|Items]] is. _Book_ would be the most common media type of most libraries. Unlike [[Authors|Author]], Items can only be assigned one Media Type. Three Media Types as automatically created on plugin installation: _Book_, _DVD_ and _Graphic Novel_. These can be deleted, modified or added to without causing disruption to any core plugin functionality.
+
+Certain Media Types allow additional Item meta to be saved. Specifying the Media Type _Book_ allows meta such as the Item's ISBN number to be entered. Changing an Item's Media Type causes all meta associated with the previous Media Type to be deleted when the Item is saved/published/updated.

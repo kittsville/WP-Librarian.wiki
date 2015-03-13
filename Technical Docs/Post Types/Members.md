@@ -1,4 +1,4 @@
-Members are the [WordPress Post Type](http://codex.wordpress.org/Post_Types) used to represent patrons of the library.
+Members are the [[post type|Post-Types]] used to represent patrons of the library.
 
 Members are capable of borrowing [[Items]] (books) from or donating items to the library. Borrowing an item from the library creates a [[Loan|Loans]]. If the item is returned late the librarian can choose to [[fine|Fines]] the member.
 

@@ -1,4 +1,4 @@
-Loans are the [WordPress Post Type](http://codex.wordpress.org/Post_Types) used to represent the borrowing of an [[Item|Items]] from a library [[Member|Members]].
+Loans are the [[post type|Post-Types]] used to represent the borrowing of an [[Item|Items]] from a library [[Member|Members]].
 
 Loans hold information on which Item was loaned to whom, when and by which [[Librarian]]. Additional information is added to the Loan when the Item is returned and if a [[Fine|Fines]] is incurred.
 

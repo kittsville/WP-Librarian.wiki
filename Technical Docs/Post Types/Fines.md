@@ -1,4 +1,4 @@
-Fines are the [WordPress Post Type](http://codex.wordpress.org/Post_Types) used to represent the charge (optionally) incurred when an [[Item|Items]] on [[Loan|Loans]] is returned after it was due to be returned.
+Fines are the [[post type|Post-Types]] used to represent the charge (optionally) incurred when an [[Item|Items]] on [[Loan|Loans]] is returned after it was due to be returned.
 
 Created when an item is returned. The [[Librarian]] returning the Item is given the option to choose whether to fine the Member to waver the fine. If the Librarian chooses to fine the Member, the fine is calculated as the number of days late X the Library's charge per days late. For example: a book returned on the 5th that was due on the 3rd, at a library where the daily charge is `£0.20`, would be `2 X £0.20 = £0.40` as the book was returned 2 days after it was due. For security reasons it is not possible for a Librarian to choose how much to fine the Member.
 

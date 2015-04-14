@@ -11,4 +11,4 @@ Badger Claw is currently planned for April but it is most likely that date will 
 - Item cover images lacking URLs: Because internal Dashboard links are all dynamically generated the URLs you see are only generated so you can copy them for convenience or Ctrl + Click to open them in a new tab. Cover images link to the page for managing the item but have no psudo-URL.
 
 ###Planned Misc.
--Use of post meta for foreign keys: This makes lookups take a lot longer as another table needs to be queried then its resulting serialised data has to be parsed. Using the appropriate `post_parent` column of the posts table would make considerably more sense and hopefully speed things up slightly.
+- Use of post meta for foreign keys: This makes lookups take a lot longer as another table needs to be queried then its resulting serialised data has to be parsed. Using the appropriate `post_parent` column of the posts table would make considerably more sense and hopefully speed things up slightly.

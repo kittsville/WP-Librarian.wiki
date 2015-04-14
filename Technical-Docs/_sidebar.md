@@ -4,11 +4,11 @@
 [[Items]]  
 [[Members]]  
 [[Loans]]  
-[[Fines]]
+[[Fines]]  
 
 [[Taxonomies]]  
 [[Author]]  
-[[Media Type]]
+[[Media Type]]  
 
 [[User Roles]]  
 [[Librarian|Librarians]]  
@@ -16,5 +16,5 @@
 
 Alpha Releases  
 [[V1 Fox Paw]]  
-[[V2 Wolf Tail]]
-[[V3 Badger Claw]]
+[[V2 Wolf Tail]]  
+[[V3 Badger Claw]]  

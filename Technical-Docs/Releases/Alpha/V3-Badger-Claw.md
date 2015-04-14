@@ -4,11 +4,14 @@ Badger Claw is currently planned for April but it is most likely that date will 
 - Sortable Admin Tables: Sort Item/Member/Loan/Fine post tables by previously unsortable columns such as item status or loan due date.
 - Minified Assets: While WordPress has built in minification it's recommended that developers use minified assets for production.
 - Email notifications: To avoid librarians having to regularly check the site they could instead have emails to inform them of items approaching their deadline. Emails could also be sent to members if they provided an email address. Using a 3rd party for text notifications is probably fantasy unless someone else starts contributing to this repo besides me.
+- The 'Delete' button to delete a library object on the Dashboard is now coloured red to warn of its final nature
 
 ###Planned Fixes
 - The no selection bug: On certain Dashboard pages librarians were able to create invalid loans by failing to select a member. This is present in [[Wolf Tail|V2 Wolf Tail]] but not [[Fox Paw|V1 Fox Paw]].
 - Admin only settings: In order to access the library settings page you had to be both a WP-Librarian Admin and a WordPress Admin. IIRC this is in both Wolf Tail and Fox Paw.
 - Item cover images lacking URLs: Because internal Dashboard links are all dynamically generated the URLs you see are only generated so you can copy them for convenience or Ctrl + Click to open them in a new tab. Cover images link to the page for managing the item but have no psudo-URL.
+- Items marked as delisted not appearing on the Admin Items table.
+- A query being performed to check a *user's* library level even if no user is logged in.
 
 ###Planned Misc.
 - Use of post meta for foreign keys: This makes lookups take a lot longer as another table needs to be queried then its resulting serialised data has to be parsed. Using the appropriate `post_parent` column of the posts table would make considerably more sense and hopefully speed things up slightly.

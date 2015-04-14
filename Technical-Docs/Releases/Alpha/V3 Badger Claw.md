@@ -1,4 +1,4 @@
-This release is currently planned for April but it is most likely that date will slip into early/mid Summer. Currently there are only some minor fixes since [[Wolf Tail|V2 Wolf Tail]], so only when some notable changes have occurred will Alpha v3 likely come out. If you're interested in keeping up with development of the plugin then check out the dev branch or the issues page.
+Badger Claw is currently planned for April but it is most likely that date will slip into early/mid Summer. Currently there are only some minor fixes since [[Wolf Tail|V2 Wolf Tail]], so Badger Claw will probably only come out when some notable changes have occurred. If you're interested in keeping up with development of the plugin then check out the dev branch or the issues page.
 
 ###Planned Features
 - Sortable Admin Tables: Sort Item/Member/Loan/Fine post tables by previously unsortable columns such as item status or loan due date.

@@ -8,7 +8,7 @@ Loans can also be scheduled, creating a loan that will be fulfilled at a later d
 
 ###Post Meta
 
-Loans store information about themselves and foreign keys to relevant library objects in their post meta. Below lists all post meta added by WP-Librarian, mandatory unless otherwise noted.
+Loans store information about themselves and foreign keys to connected library objects in their post meta. Below lists all post meta added by WP-Librarian, mandatory unless otherwise noted.
 
 Meta | Key | Data Type | Description
 --- | :---: | :---: | ---

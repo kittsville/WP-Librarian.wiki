@@ -8,7 +8,7 @@ Fines charged by accident, or later wavered owing to a profuse apology by the Me
 
 ###Post Meta
 
-Fines store information about themselves and foreign keys to relevant library objects in their post meta. Below lists all post meta added by WP-Librarian, mandatory unless otherwise noted.
+Fines store information about themselves and foreign keys to connected library objects in their post meta. Below lists all post meta added by WP-Librarian, mandatory unless otherwise noted.
 
 Meta | Key | Data Type | Description
 --- | :---: | :---: | ---

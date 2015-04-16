@@ -4,7 +4,7 @@ Items are similar to the default WordPress Post in that they have a title, edito
 
 ###Post Meta
 
-Items store information about themselves and foreign keys to relevant library objects in their post meta. Below lists all post meta added by WP-Librarian, mandatory unless otherwise noted.
+Items store information about themselves and foreign keys to connected library objects in their post meta. Below lists all post meta added by WP-Librarian, mandatory unless otherwise noted.
 
 Meta | Key | Data Type | Description
 --- | :---: | :---: | ---

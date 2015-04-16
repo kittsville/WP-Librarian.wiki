@@ -20,7 +20,7 @@ Return Date<sup>†</sup> | `wp_lib_return_date` | Unix time stamp | The date/ti
 Return Librarian<sup>†</sup> | `wp_lib_return_user` | Integer | The user ID of the librarian who marked the item as having been returned. This will match the post author of the fine, were one charged
 Item ID | `wp_lib_item` | Integer | The post ID of the item that was loaned
 Member ID | `wp_lib_member` | Integer | The post ID of the member that borrowed the item
-Loan Status | `wp_lib_status` | Integer | The current status of the loan, [see below](#Loan Status)
+Loan Status | `wp_lib_status` | Integer | The current status of the loan, [see below](#loan-status)
 Renewed<sup>Δ</sup> | `wp_lib_renew` | Array (Serialised) | Each post meta instance represents a time the loan was renewed. Each instance contains: current time stamp, loan's previous End Date, librarian's user ID
 
 * Optional post meta

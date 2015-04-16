@@ -13,7 +13,9 @@ Meta | Key | Data Type | Description
 Phone No.^* | `wp_lib_member_phone` | String | Member's phone number (presumed landline/work)
 Mobile No.^* | `wp_lib_member_mobile` | String | Member's mobile phone number
 Email^* | `wp_lib_member_email` | String | Member's email address
-Archived^‡ | `wp_lib_member_archive` | Whether the member has been archived. This hides them from dropdown menus when loaning items, allowing ex-members to be kept on record for archiving purposes without clogging up regular library usage
+Archived^‡ | `wp_lib_member_archive` | Integer | Whether the member has been archived. This hides them from dropdown menus when loaning items, allowing ex-members to be kept on record for archiving purposes without clogging up regular library usage
+Payments^Δ | `wp_lib_payments` | Serialised | Every payment made by the member to offset their late fines. Each post meta entry is a single fine payment
 
 * Optional post meta
 ‡ Optional post meta that if present and equal to `1` are `True` and otherwise `False`
+Δ Post meta with multiple values

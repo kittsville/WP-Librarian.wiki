@@ -14,14 +14,14 @@ Meta | Key | Data Type | Description
 --- | :---: | :---: | ---
 Start Date | `wp_lib_start_date` | Unix time stamp | The date/time the item was scheduled to be given to the member
 End Date | `wp_lib_end_date` | Unix time stamp | The date/time the item was scheduled to be returned. If the item is renewed this date is updated and the previous date saved in the renewal data
-Given Date^† | `wp_lib_give_date` | Unix time stamp | The date/time the item was actually given to the member. This will match the start date if the item is directly loaned rather than scheduled
-Given Librarian^† | `wp_lib_give_user` | Integer | The user ID of the librarian who marked the item as having left the library. This will match the post author if the item is directly loaned rather than scheduled
-Return Date^† | `wp_lib_return_date` | Unix time stamp | The date/time the item was actually returned
-Return Librarian^† | `wp_lib_return_user` | Integer | The user ID of the librarian who marked the item as having been returned. This will match the post author of the fine, were one charged
+Given Date<sup>†</sup> | `wp_lib_give_date` | Unix time stamp | The date/time the item was actually given to the member. This will match the start date if the item is directly loaned rather than scheduled
+Given Librarian<sup>†</sup> | `wp_lib_give_user` | Integer | The user ID of the librarian who marked the item as having left the library. This will match the post author if the item is directly loaned rather than scheduled
+Return Date<sup>†</sup> | `wp_lib_return_date` | Unix time stamp | The date/time the item was actually returned
+Return Librarian<sup>†</sup> | `wp_lib_return_user` | Integer | The user ID of the librarian who marked the item as having been returned. This will match the post author of the fine, were one charged
 Item ID | `wp_lib_item` | Integer | The post ID of the item that was loaned
 Member ID | `wp_lib_member` | Integer | The post ID of the member that borrowed the item
 Loan Status | `wp_lib_status` | Integer | The current status of the loan, [see below](#Loan Status)
-Renewed^Δ | `wp_lib_renew` | Array (Serialised) | Each post meta instance represents a time the loan was renewed. Each instance contains: current time stamp, loan's previous End Date, librarian's user ID
+Renewed<sup>Δ</sup> | `wp_lib_renew` | Array (Serialised) | Each post meta instance represents a time the loan was renewed. Each instance contains: current time stamp, loan's previous End Date, librarian's user ID
 
 * Optional post meta
 † Post meta that has a reasonable expectation of eventually existing (such as the date an item is returned)

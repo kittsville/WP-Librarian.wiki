@@ -8,16 +8,16 @@ Items store information about themselves and foreign keys to relevant library ob
 
 Meta | Key | Data Type | Description
 --- | :---: | :---: | ---
-Member ID^† | `wp_lib_member` | Integer | Member currently in possession of the item
-Loan ID^† | `wp_lib_loan` | Integer | Current active loan of the item
-ISBN^* | `wp_lib_item_isbn` | Integer | If the item is a book, its [ISBN number](http://en.wikipedia.org/wiki/International_Standard_Book_Number)
-Loanable^‡ | `wp_lib_item_loanable` | Integer | Whether the item can be loaned
-Delisted^‡ | `wp_lib_item_delist` | Integer | Whether the item is hidden from the main public listing. This does not stop the item being accessed by its public URL
-Display Donor^‡ | `wp_lib_display_donor` | Integer | Whether to publicly display the item's donor. Logged in librarians can always see the item's donor on public pages
-Condition^* | `wp_lib_item_condition` | Integer | The physical state of an item. 4 = brand new, 1 = tatty
-Barcode^* | `wp_lib_item_barcode` | Integer | A number that can be used to reference the item
-Cover^* | `wp_lib_item_cover_type` | Integer | Whether the item is 2 - hardback or 3 - softback. No value equates to unknown/not a book
-Donor^* | `wp_lib_item_donor` | Integer | Post ID of member who donated the item
+Member ID<sup>†</sup> | `wp_lib_member` | Integer | Member currently in possession of the item
+Loan ID<sup>†</sup> | `wp_lib_loan` | Integer | Current active loan of the item
+ISBN<sup>*</sup> | `wp_lib_item_isbn` | Integer | If the item is a book, its [ISBN number](http://en.wikipedia.org/wiki/International_Standard_Book_Number)
+Loanable<sup>‡</sup> | `wp_lib_item_loanable` | Integer | Whether the item can be loaned
+Delisted<sup>‡</sup> | `wp_lib_item_delist` | Integer | Whether the item is hidden from the main public listing. This does not stop the item being accessed by its public URL
+Display Donor<sup>‡</sup> | `wp_lib_display_donor` | Integer | Whether to publicly display the item's donor. Logged in librarians can always see the item's donor on public pages
+Condition<sup>*</sup> | `wp_lib_item_condition` | Integer | The physical state of an item. 4 = brand new, 1 = tatty
+Barcode<sup>*</sup> | `wp_lib_item_barcode` | Integer | A number that can be used to reference the item
+Cover<sup>*</sup> | `wp_lib_item_cover_type` | Integer | Whether the item is 2 - hardback or 3 - softback. No value equates to unknown/not a book
+Donor<sup>*</sup> | `wp_lib_item_donor` | Integer | Post ID of member who donated the item
 
 * Optional post meta
 ‡ Optional post meta that if present and equal to `1` are `True` and otherwise `False`

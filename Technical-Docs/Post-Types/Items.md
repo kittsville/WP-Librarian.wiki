@@ -20,4 +20,4 @@ Cover^* | `wp_lib_item_cover_type` | Integer | Whether the item is 2 - hardback 
 Donor^* | `wp_lib_item_donor` | Integer | Post ID of member who donated the item
 
 * Optional post meta
-‡ Optional post meta that, if present and equal to `1` are `True` and otherwise `False`
+‡ Optional post meta that if present and equal to `1` are `True` and otherwise `False`

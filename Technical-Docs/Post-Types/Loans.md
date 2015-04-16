@@ -23,9 +23,9 @@ Member ID | `wp_lib_member` | Integer | The post ID of the member that borrowed 
 Loan Status | `wp_lib_status` | Integer | The current status of the loan, [see below](#loan-status)
 Renewed<sup>Δ</sup> | `wp_lib_renew` | Array (Serialised) | Each post meta instance represents a time the loan was renewed. Each instance contains: current time stamp, loan's previous End Date, librarian's user ID
 
-* Optional post meta
-† Post meta that has a reasonable expectation of eventually existing (such as the date an item is returned)
-Δ Post meta with multiple values
+\* Optional post meta  
+† Post meta that has a reasonable expectation of eventually existing (such as the date an item is returned)  
+Δ Post meta with multiple values  
 
 Note: Given Librarian and Return Librarian were only added in [[Wolf Tail|V2 Wolf Tail]]. For pre-Wolf Tail installations these meta values should be considered optional.
 

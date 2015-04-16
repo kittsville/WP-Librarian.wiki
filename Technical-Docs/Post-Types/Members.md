@@ -6,7 +6,7 @@ Members can only be viewed on the front-end by logged in [[Librarians]] as part 
 
 ###Post Meta
 
-Members store information about themselves and foreign keys to relevant library objects in their post meta. Below lists all post meta added by WP-Librarian, mandatory unless otherwise noted.
+Members store information about themselves in their post meta. Below lists all post meta added by WP-Librarian, mandatory unless otherwise noted.
 
 Meta | Key | Data Type | Description
 --- | :---: | :---: | ---

@@ -16,6 +16,6 @@ Email<sup>*</sup> | `wp_lib_member_email` | String | Member's email address
 Archived<sup>‡</sup> | `wp_lib_member_archive` | Integer | Whether the member has been archived. This hides them from dropdown menus when loaning items, allowing ex-members to be kept on record for archiving purposes without clogging up regular library usage
 Payments<sup>Δ</sup> | `wp_lib_payments` | Array (Serialised) | Each post meta instance represents a single payment made by the member to offset their late fines. Each entry contains: current time stamp, the amount paid and the librarian's user ID
 
-* Optional post meta
-‡ Optional post meta that if present and equal to `1` are `True` and otherwise `False`
-Δ Post meta with multiple values
+\* Optional post meta  
+‡ Optional post meta that if present and equal to `1` are `True` and otherwise `False`  
+Δ Post meta with multiple values  

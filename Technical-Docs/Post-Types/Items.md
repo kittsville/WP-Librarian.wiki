@@ -19,5 +19,5 @@ Barcode<sup>*</sup> | `wp_lib_item_barcode` | Integer | A number that can be use
 Cover<sup>*</sup> | `wp_lib_item_cover_type` | Integer | Whether the item is 2 - hardback or 3 - softback. No value equates to unknown/not a book
 Donor<sup>*</sup> | `wp_lib_item_donor` | Integer | Post ID of member who donated the item
 
-* Optional post meta
-‡ Optional post meta that if present and equal to `1` are `True` and otherwise `False`
+\* Optional post meta  
+‡ Optional post meta that if present and equal to `1` are `True` and otherwise `False`  

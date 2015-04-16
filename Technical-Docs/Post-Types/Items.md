@@ -8,8 +8,8 @@ Items store information about themselves and foreign keys to connected library o
 
 Meta | Key | Data Type | Description
 --- | :---: | :---: | ---
-Member ID<sup>†</sup> | `wp_lib_member` | Integer | Member currently in possession of the item
-Loan ID<sup>†</sup> | `wp_lib_loan` | Integer | Current active loan of the item
+Member ID | `wp_lib_member` | Integer | Member currently in possession of the item
+Loan ID | `wp_lib_loan` | Integer | Current active loan of the item
 ISBN<sup>*</sup> | `wp_lib_item_isbn` | Integer | If the item is a book, its [ISBN number](http://en.wikipedia.org/wiki/International_Standard_Book_Number)
 Loanable<sup>‡</sup> | `wp_lib_item_loanable` | Integer | Whether the item can be loaned
 Delisted<sup>‡</sup> | `wp_lib_item_delist` | Integer | Whether the item is hidden from the main public listing. This does not stop the item being accessed by its public URL

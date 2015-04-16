@@ -12,6 +12,8 @@ Badger Claw is currently planned for April but it is most likely that date will 
 - Item cover images lacking URLs: Because internal Dashboard links are all dynamically generated the URLs you see are only generated so you can copy them for convenience or Ctrl + Click to open them in a new tab. Cover images link to the page for managing the item but have no psudo-URL.
 - Items marked as delisted not appearing on the Admin Items table.
 - A query being performed to check a *user's* library level even if no user is logged in.
+- PHP Undefined offset notice on item and member admin post tables
+- PHP Strict errors caused by the library object class using the same function name `create` as its child classes but a different scope and different parameters
 
 ###Planned Misc.
 - Use of post meta for foreign keys: This makes lookups take a lot longer as another table needs to be queried then its resulting serialised data has to be parsed. Using the appropriate `post_parent` column of the posts table would make considerably more sense and hopefully speed things up slightly.

@@ -27,7 +27,7 @@ Renewed<sup>Δ</sup> | `wp_lib_renew` | Array (Serialised) | Each post meta inst
 † Post meta that has a reasonable expectation of eventually existing (such as the date an item is returned)  
 Δ Post meta with multiple values  
 
-Note: Given Librarian and Return Librarian were only added in [[Wolf Tail|V2 Wolf Tail]]. For pre-Wolf Tail installations these meta values should be considered optional.
+Note: *Given Librarian* and *Return Librarian* were only added in [[Wolf Tail|V2 Wolf Tail]]. For pre-Wolf Tail installations these meta values should be considered optional.
 
 ###Loan Status
 

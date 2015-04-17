@@ -5,6 +5,7 @@ Badger Claw is currently planned for April but it is most likely that date will 
 - Minified Assets: While WordPress has built in minification it's recommended that developers use minified assets for production.
 - Email notifications: To avoid librarians having to regularly check the site they could instead have emails to inform them of items approaching their deadline. Emails could also be sent to members if they provided an email address. Using a 3rd party for text notifications is probably fantasy unless someone else starts contributing to this repo besides me.
 - The 'Delete' button to delete a library object on the Dashboard is now coloured red to warn of its final nature
+- A link to edit each member on the members admin post table. This saves going via the Dashboard
 
 ###Planned Fixes
 - The no selection bug: On certain Dashboard pages librarians were able to create invalid loans by failing to select a member. This is present in [[Wolf Tail|V2 Wolf Tail]] but not [[Fox Paw|V1 Fox Paw]].
@@ -13,7 +14,10 @@ Badger Claw is currently planned for April but it is most likely that date will 
 - Items marked as delisted not appearing on the Admin Items table.
 - A query being performed to check a *user's* library level even if no user is logged in.
 - PHP Undefined offset notice on item and member admin post tables
+- PHP Undefined index notice when on edit item/member pages
 - PHP Strict errors caused by the library object class using the same function name `create` as its child classes but a different scope and different parameters
+- The notification for deleted library objects listing them as plural ('Items deleted') when only single items were deleted
 
 ###Planned Misc.
 - Use of post meta for foreign keys: This makes lookups take a lot longer as another table needs to be queried then its resulting serialised data has to be parsed. Using the appropriate `post_parent` column of the posts table would make considerably more sense and hopefully speed things up slightly.
+- Removal of 'Placeholder' field for items marked as DVDs

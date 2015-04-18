@@ -11,6 +11,38 @@ To access the Library Dashboard users must be at the minimum a librarian and thu
 `$buttons`  
 An array of the buttons that will be rendered to the Dashboard.
 
+###Example
+
+If you wanted to add a button that links to your custom Dashboard page `loan-statistics`, but only appeared to [[Library Admins]], you could do the following:
+
+```
+
+add_filter('wp_lib_dash_home_buttons', 'adds_statistics_page_button');
+
+function adds_statistics_page_button(Array $buttons) {
+	// Stops regular librarians seeing the button
+	if (!wp_lib_is_library_admin())
+		return $buttons;
+	
+	// Inserts button at the end
+	$buttons[] = array(
+		'bName'	=> 'Loan Statistics',
+		'icon'	=> 'chart-line',
+		'link'	=> 'dash-page',
+		'value'	=> 'loan-statistics',
+		'title'	=> 'View detailed statics on item loan history'
+	);
+	
+	return $buttons;
+}
+
+```
+
+Which would create the following button, visible only to Library Admins:  
+[[Images/loan-icon.png]]
+
+Note: Make sure to add user privilege checking to the dash page as well, otherwise non-admins could access library admin dash pages using the direct URL.
+
 ###Dashboard Buttons
 
 Dashboard buttons are associative arrays of properties that are used client-side to render the buttons as part of the dynamically generated dash pages. In addition to the properties listed below, after the filter is applied all Dash buttons are given `type => dash-button` so that the Dash page element is rendered correctly client-side.

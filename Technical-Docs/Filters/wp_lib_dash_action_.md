@@ -1,6 +1,6 @@
 ###Description
 
-This hook allows developers to modify a specific Dash action. Dash actions are requests from the Library Dashboard to modify the library in some way. This hook could be used to add a custom Dash action.
+This hook allows developers to modify a specific Dash action. Dash actions are requests from the [[Library Dashboard]] to modify the library in some way. This hook could be used to add a custom Dash action.
 
 ###Context
 

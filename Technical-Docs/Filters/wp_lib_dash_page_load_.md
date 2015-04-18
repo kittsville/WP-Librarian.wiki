@@ -7,7 +7,7 @@ To access the Library Dashboard users must be at the minimum a librarian and thu
 
 ###Parameters
 
-`$ajax_page`
+`$ajax_page`  
 The instance of WP-Librarian's Dashboard page loading class WP_LIB_AJAX_PAGE. Access to this is necessary to render the Dashboard page when finished, or call an error if one occurs.
 
 ###Example

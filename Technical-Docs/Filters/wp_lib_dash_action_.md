@@ -5,3 +5,33 @@ This hook allows developers to modify a specific Dash action. Dash actions are r
 ###Context
 
 To access the Library Dashboard users must be at the minimum a [[librarian|Librarians]] and thus logged in as a WordPress user. No [nonce](https://codex.wordpress.org/WordPress_Nonces) validation has yet happened as nonces are specific to the Dash page they came from.
+
+###Parameters
+
+`$ajax_action`  
+The instance of WP-Librarian's Dashboard action class WP_LIB_AJAX_ACTION. Access to this is necessary to handle completing the AJAX request properly.
+
+###Example
+
+Suppose you want to disallow all non-[[Library Admins]] from deleting Items, Members, Loans or Fines. You could use the following code:
+
+```
+
+add_action('wp_lib_dash_action_delete-object', 'my_fortune');
+
+function my_fortune(WP_LIB_AJAX_ACTION $ajax_action) {
+	// If user a is a library admin, allows them to continue
+	if (wp_lib_is_library_admin())
+		return;
+	
+	$ajax_action->addNotification('Only Library Admins are allowed to delete things', 1);
+	$ajax_action->endAction(false);
+}
+
+```
+
+So, when non-admins try to delete something they see:
+
+[[/images/deletion-prevented.png]]
+
+Note: In order to get the notification to display on the Dashboard as an error you need to pass `1` after your message to addNotification(). This tells WP-Librarian that it's an error message but it hasn't got its own WP-Librarian error code. If you've used an appropriate filter to add your own custom error to the plugin's error listings then by all means use that instead.

@@ -17,9 +17,9 @@ If you wanted to add a button that links to your custom Dashboard page `loan-sta
 
 ```
 
-add_filter('wp_lib_dash_home_buttons', 'adds_statistics_page_button');
+add_filter('wp_lib_dash_home_buttons', 'add_statistics_page_button');
 
-function adds_statistics_page_button(Array $buttons) {
+function add_statistics_page_button(Array $buttons) {
 	// Stops regular librarians seeing the button
 	if (!wp_lib_is_library_admin())
 		return $buttons;

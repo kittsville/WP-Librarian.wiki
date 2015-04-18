@@ -39,7 +39,7 @@ function adds_statistics_page_button(Array $buttons) {
 ```
 
 Which would create the following button, visible only to Library Admins:  
-[[Images/loan-icon.png]]
+[[/images/loan-icon.png]]
 
 Note: Make sure to add user privilege checking to the dash page as well, otherwise non-admins could access library admin dash pages using the direct URL.
 

@@ -4,7 +4,7 @@ This filter is applied to the large buttons on the [[Library Dashboard]] home pa
 
 ###Context
 
-To access the Library Dashboard users must be at the minimum a librarian and thus logged in as a WordPress user.
+To access the Library Dashboard users must be at the minimum a [[librarian|Librarians]] and thus logged in as a WordPress user.
 
 ###Parameters
 

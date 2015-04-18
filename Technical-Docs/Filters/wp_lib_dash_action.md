@@ -38,3 +38,8 @@ function my_fortune(WP_LIB_AJAX_ACTION $ajax_action) {
 	// Adds fortune to notification buffer, which is cleared when the AJAX request finishes
 	$ajax_action->addNotification($random_fortune);
 }
+
+```
+
+And, as if by magic, every time I loan/return an item or perform any other Dash action:  
+[[/images/fortune-notification.png]]

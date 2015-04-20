@@ -4,7 +4,7 @@ Badger Claw is currently planned for April but it is most likely that date will 
 - Sortable Admin Tables: Sort Item/Member/Loan/Fine post tables by previously unsortable columns such as item condition or loan due date.
 - Minified Assets: While WordPress has built in minification it's recommended that developers use minified assets for production.
 - Email notifications: To avoid librarians having to regularly check the site they could instead have emails to inform them of items approaching their deadline. Emails could also be sent to members if they provided an email address. Using a 3rd party for text notifications is probably fantasy unless someone else starts contributing to this repo besides me.
-- The 'Delete' button to delete a library object on the Dashboard is now coloured red to warn of its final nature
+- Button to delete a library object on the Dashboard being coloured red to warn of its permanent nature
 - A link to edit each member on the members admin post table. This saves going via the Dashboard
 - Multiple documented plugin hooks, allowing developers to create plugins that interact with WP-Librarian
 

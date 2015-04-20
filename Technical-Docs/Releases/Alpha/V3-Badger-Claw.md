@@ -22,5 +22,4 @@ Badger Claw is currently planned for April but it is most likely that date will 
 - The notification for deleted library objects listing them as plural ('Items deleted') when only single items were deleted
 
 ###Planned Misc.
-- Use of post meta for foreign keys: This makes lookups take a lot longer as another table needs to be queried then its resulting serialised data has to be parsed. Using the appropriate `post_parent` column of the posts table would make considerably more sense and hopefully speed things up slightly.
 - Removal of 'Placeholder' field for items marked as DVDs

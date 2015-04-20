@@ -49,7 +49,7 @@ These two snippets produce the following settings tab:
 [[/images/settings-tab.png]]
 
 URL: `edit.php?post_type=wp_lib_items&page=wp-lib-settings&tab=my_tab`  
-From there you could register WordPress settings for your settings section with `[register_setting()](https://codex.wordpress.org/Function_Reference/register_setting)` then register fields for those settings with `[add_settings_field()](https://codex.wordpress.org/Function_Reference/add_settings_field)`.
+From there you could register WordPress settings for your settings section with [register_setting()](https://codex.wordpress.org/Function_Reference/register_setting) then register fields for those settings with [add_settings_field()](https://codex.wordpress.org/Function_Reference/add_settings_field).
 
 ###Settings Tabs Format
 

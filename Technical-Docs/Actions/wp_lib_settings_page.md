@@ -1,5 +1,9 @@
 This action hook allows developers to enqueue their own scripts and styles on the WP-Librarian settings page. Assets can be loaded on specific settings page tabs or on all of them.
 
+###Context
+
+This hook is called near the top of the settings page template file. Having reached this hook implies that the user is at least a [[Library Admin|Library Admins]], or has been given the `wp_lib_change_settings` WordPress [capability](http://codex.wordpress.org/Roles_and_Capabilities) by some other means.
+
 ###Parameters
 
 `$tab`  

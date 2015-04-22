@@ -1,12 +1,12 @@
-WordPress provides a structure for plugins to save, retrieve and modify options used to configure themselves. WordPress also provides means to easily bundle these options together and display interfaces for modifying them. WP-Librarian has its own classes built on top to handle common tasks. But first, as it confused me originally, an overview of how settings work in WordPress.
+WordPress provides a structure for plugins to save, retrieve and modify their options. WordPress also provides means to easily bundle these options together and display interfaces for modifying them. WP-Librarian has its own classes built on top to handle common tasks. But first, as it confused me originally, an overview of how settings work in WordPress.
 
 ###Settings, fields and options (oh my!)
 
-If you're wondering why settings and options keep be referred to differently depending on context, it's because depending on context one of them will be relevant. Settings (and its associated terms) refer to the viewing, and changing of settings by WordPress users via pages on the Admin Dashboard. Options refer to the fetching, deleting and updating of options by plugins. Settings provide the means for users to interact with options.
+If you're wondering why settings and options keep being referred to differently depending on context, it's because they refer to different aspects of plugin configuration. Settings (and its associated terms) refer to the viewing and changing of settings by WordPress users via pages on the Admin Dashboard. Options refer to the fetching, deleting and updating of options by plugins. Settings provide the means for users to interact with options.
 
-The Settings API wasn't always around, so part of the terminology difference is probably because they wanted it to be called something fancy and different when they added it.
+The Settings API wasn't always around, so you might see some older plugins using seemingly convoluted means for managing options.
 
-Settings and options have their own selection of functions which are well documented on the WordPress Codex, so I'll just skim over how everything works.
+Settings and options have their own selection of functions which are well documented on the WordPress Codex (see: [Settings API](http://codex.wordpress.org/Settings_API) & [Options API](http://codex.wordpress.org/Options_API)), so I'll just skim over how everything works.
 
 ####Settings
 
@@ -14,11 +14,11 @@ Settings belong to settings sections, groups of related settings which you can e
 
 ####Settings Fields
 
-Fields belong to settings, they are single input fields that each setting should have at least one of. It is advised that you bundle related configuration options into arrays of options, as getting an option = a database query. Fields hold callbacks to render the user input fields.
+Fields belong to settings, they are input fields that each setting should have at least one of. It is advised that you bundle related configuration options into arrays of options, as getting an option = a database query. Fields hold callbacks to render the user input fields.
 
 ####Options
 
-Options are where settings are saved. You can retrieve an option using [get_option()](https://codex.wordpress.org/Function_Reference/get_option). All of your plugin's state should be stored via options.
+Options are where settings are saved as $key/$value pairs. You can retrieve an option using [get_option($key)](https://codex.wordpress.org/Function_Reference/get_option). All of yo	ur plugin's state should be stored via options.
 
 ###Using WP-Librarian hooks
 
@@ -55,9 +55,9 @@ function add_my_settings_tab($settings_tabs) {
 
 If you now visit WP-Librarian's settings page you'll see a new tab has appeared:
 
-[[/images/settings-tab.png]]
+[[/images/settings-tab-no-section.png]]
 
-Notice the lack of content. That's because WP-Librarian is instructing WordPress to render the settings section `my_settings_section`, which currently doesn't exist. As such, lets do that!
+Notice the lack of content. That's because WP-Librarian is instructing WordPress to render the settings section `my_settings_section`, which currently doesn't exist. As such, lets register the settings section.
 
 As we're using WP-Librarian's class WP_LIB_SETTINGS_SECTION we'll be registering the section, its settings and those settings' fields all at once.
 
@@ -140,8 +140,8 @@ The code above creates a settings section called `my_settings_section` that will
 
 Together, the above code generates this tab with its settings section:
 
-[[images/settings-section.png]]
+[[/images/settings-section.png]]
 
-If you got a 114 error (Option does not exist) that's because, as you might expect, these options don't exist yet. When this error occurs WP-Librarian checks the validity of all of its settings, which includes the ones you added earlier. As such you should only have to refresh the page and the fields will now display with the default values.
+If you got a 114 error (Option does not exist) that's because, as you might expect, these options don't exist yet. When this error occurs WP-Librarian checks the validity of all of its settings, which includes the ones you added earlier. When this happens your options will be created with their default values. As such you should only have to refresh the page and the fields will now display with the default values.
 
 Note that you could have multiple settings sections displaying on one tab.

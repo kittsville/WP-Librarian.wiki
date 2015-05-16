@@ -13,7 +13,7 @@ An array of all known errors that can occur in WP-Librarian
 
 ###Example
 
-Suppose you want to add your own custom error to the error block reserved for plugins (1000+) and have chosen to use the range 2000-2099. If your custom error was error 2074 "++?????++ Out of Cheese Error. Redo From Start." then you would use the following code:
+Suppose you want to add your own custom error to the error block reserved for plugins (1000+) and have chosen to use the range 2000-2099. If your custom error was error *2074* *"++?????++ Out of Cheese Error. Redo From Start."* then you would use the following code:
 
 ```
 

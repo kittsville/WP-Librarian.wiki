@@ -2,7 +2,7 @@
 
 This filter is applied to WP-Librarian's list of error codes, allowing you to add your own error codes or modify existing errors and their descriptions.
 
-Note: When adding entries to the array use strings rather than integers to refer to error codes as not to conflate the position of the error's description in the array (its index) with the error code. Additionally, if any unsuspecting developer uses `array_merge` to add their error codes to the array it will re-index the array and your error codes will change.
+When adding entries to the array use strings rather than integers to refer to error codes as not to conflate the position of the error's description in the array (its index) with the error code. Additionally, if any unsuspecting developer uses `array_merge` to add their error codes to the array it will re-index the array and your error codes will change.
 
 ###Context
 

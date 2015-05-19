@@ -1,5 +1,5 @@
 ###Description
-This hook allows developers to add their own [[Library Dashboard]] pages or overwrite default pages with their own. If there's a specific URL you want to define content for then please use [[wp_lib_dash_page_load_$my_page|wp_lib_dash_page_load_]], where $my_page is the name of your page.
+This hook allows developers to add their own [[Library Dashboard]] pages or overwrite default pages with their own. If there's a specific URL you want to define content for then use [[wp_lib_dash_page_$my_page|wp_lib_dash_page_]], where $my_page is the name of your page.
 
 ###Context
 
@@ -19,7 +19,7 @@ If you wanted to block access to all Dashboard pages is a user's ID was odd, you
 
 ```
 
-add_filter('wp_lib_dash_page_load', 'restrict_odd_users', 10, 2);
+add_filter('wp_lib_dash_page', 'restrict_odd_users', 10, 2);
 
 function restrict_odd_users(WP_LIB_AJAX_PAGE $ajax_page, $page_name) {
 	// The ID of the current WordPress user

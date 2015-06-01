@@ -1,5 +1,6 @@
 ###Description
-This hook allows developers to add their own [[Library Dashboard]] pages or overwrite default pages with their own. If there's a specific URL you want to define content for then use [[wp_lib_dash_page_$my_page|wp_lib_dash_page_]], where $my_page is the name of your page.
+
+This action hook allows developers to add their own [[Library Dashboard]] pages or overwrite default pages with their own. If there's a specific URL you want to define content for then use [[wp_lib_dash_page_$my_page|wp_lib_dash_page_]], where $my_page is the name of your page.
 
 ###Context
 
@@ -51,4 +52,12 @@ Then, if you visit any Dashboard page and your user ID isn't even, you'll be gre
 
 [[/images/restrict-dash-access.png]]
 
-But if you visit a Dash page and your user ID is even, you'll see the regular page.
+But if you visit a Dash page and your user ID is an even number you'll see the regular page.
+
+###See Also
+
+[[wp_lib_dash_page_]]
+[[wp_lib_dash_action]]
+[[wp_lib_dash_action_]]
+[[wp_lib_dash_api]]
+[[wp_lib_dash_api_]]

@@ -1,5 +1,8 @@
 ###Description
-This hook allows developers to add their own [[Library Dashboard]] page or overwrite a default page with their own. Call this hook with the name of the Dash page you want to create/overwrite, so if you wanted to overwrite the View Items page with your own custom page then you'd use the hook `wp_lib_dash_page_view-items`.
+
+This action hook allows developers to add their own [[Library Dashboard]] page or overwrite a default page with their own.
+
+Call this hook with the name of the Dash page you want to create/overwrite, so if you wanted to overwrite the View Items page with your own custom page then you'd use the hook `wp_lib_dash_page_view-items`.
 
 ###Context
 
@@ -47,3 +50,11 @@ This would create the following Dash page:
 [[/images/my-dash-page.png]]
 
 The browser tab's title would appear as 'My Dash Page ‹ Site Name', where 'Site Name' would be the name of your WordPress installation, as set in your site's General Options.
+
+###See Also
+
+[[wp_lib_dash_page]]
+[[wp_lib_dash_action]]
+[[wp_lib_dash_action_]]
+[[wp_lib_dash_api]]
+[[wp_lib_dash_api_]]

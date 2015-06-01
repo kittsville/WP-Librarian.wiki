@@ -1,6 +1,6 @@
 ###Description
 
-This hook allows developers to modify all Dash actions, requests from the Library Dashboard to modify the library in some way. Besides modifying existing Dash actions, this hook could be used to add multiple new Dash actions via a `switch` statement, similar to how WP-Librarian currently handles Dash actions. If you only want to add a single custom Dash action the more specific hook [[wp_lib_dash_action_]] would be more appropriate.
+This action hook allows developers to modify all Dash actions, requests from the Library Dashboard to modify the library in some way. Besides modifying existing Dash actions, this hook could be used to add multiple new Dash actions via a `switch` statement, similar to how WP-Librarian currently handles Dash actions. If you only want to add a single custom Dash action the more specific hook [[wp_lib_dash_action_]] would be more appropriate.
 
 ###Context
 
@@ -43,3 +43,11 @@ function my_fortune(WP_LIB_AJAX_ACTION $ajax_action) {
 
 And, as if by magic, every time I loan/return an item or perform any other Dash action:  
 [[/images/fortune-notification.png]]
+
+###See Also
+
+[[wp_lib_dash_action_]]
+[[wp_lib_dash_page]]
+[[wp_lib_dash_page_]]
+[[wp_lib_dash_api]]
+[[wp_lib_dash_api_]]

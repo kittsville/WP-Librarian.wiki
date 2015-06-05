@@ -6,7 +6,7 @@ We don't talk about pre-alpha.
 
 ###Alpha Releases
 
-The first public series of WP-Librarian releases, named after animals. Versions tended to be completely different from each other and each release was accompanied by panicked hot-fixes.
+The first public series of WP-Librarian releases, named after animals. Versions tended to be completely different from each other and each release was accompanied by panicked hot-fixes. All Alpha releases are V0.X e.g. V0.2
 
 Name | Version | Sub-Version | Planned Release | Released
 --- | :---: | :---: | :---: | ---
@@ -16,7 +16,7 @@ Name | Version | Sub-Version | Planned Release | Released
 
 ###Beta Releases
 
-A planned series of releases to ready WP-Librarian for production release and submission to the [WordPress Plugin Repository](https://wordpress.org/plugins/). These releases will be named after artists I listened to while writing WP-Librarian and its associated [Dev Kit](https://github.com/kittsville/WP-Librarian-Dev-Kit).
+A planned series of releases to ready WP-Librarian for production release and submission to the [WordPress Plugin Repository](https://wordpress.org/plugins/). These releases will be named after artists I listened to while writing WP-Librarian and its associated [Dev Kit](https://github.com/kittsville/WP-Librarian-Dev-Kit).  All Beta releases are V1.X e.g. V1.3
 
 Name | Version | Sub-Version | Planned Release | Released
 --- | :---: | :---: | :---: | ---

@@ -22,3 +22,7 @@ Name | Version | Sub-Version | Planned Release | Released
 --- | :---: | :---: | :---: | ---
 [[Bowie|V1-Bowie]] | 1.1 | N/A | Late 2015 | N/A
 [[Wolfgun|V2-Wolfgun]] | 1.2 | N/A | 2016 | N/A
+
+###Production Releases
+
+There are currently no named production releases planned for WP-Librarian. As you can see from the planned release dates of the Beta releases it will be some time before this plugin even starts planning release version names/release dates. When production releases are finally reached they will be numbered starting V2.X e.g. V2.3, with each major change prompting a new release series such as V3.X. Each series of production releases will have a different naming scheme.

@@ -1,20 +1,32 @@
 #### Technical Docs
 
-[[Post Types]]  
+####[[Post Types]]
+
 [[Items]]  
 [[Members]]  
 [[Loans]]  
 [[Fines]]  
 
-[[Taxonomies]]  
+####[[Taxonomies]]
+
 [[Author]]  
 [[Media Type]]  
 
-[[User Roles]]  
+####[[User Roles]]
+
 [[Librarian|Librarians]]  
 [[Library Admin|Library Admins]]  
 
-Alpha Releases  
-[[V1 Fox Paw]]  
-[[V2 Wolf Tail]]  
-[[V3 Badger Claw]]  
+####[[Filters]]
+
+####[[Actions]]
+
+####[[Releases]]
+
+#####Alpha  
+[[Fox Paw|V1 Fox Paw]]  
+[[Wolf Tail|V2 Wolf Tail]]  
+[[Badger Claw|V3 Badger Claw]]  
+#####Beta  
+[[Bowie|V1 Bowie]]  
+[[Wolfgun|V2 Wolfgun]]  

@@ -27,3 +27,8 @@ Allows developers to modify WP-Librarian's settings. This could involve changing
 
 [[wp_lib_error_codes]]  
 Allows developers to modify WP-Librarian's error codes. This could be used to add custom error codes so that `wp_lib_error()` can be called from within your plugin, among other benefits.
+
+###Deletion Filters
+
+[[wp_lib_bypass_deletion_checks]]  
+Allows developers to skip WP-Librarian's integrity checks for certain posts.

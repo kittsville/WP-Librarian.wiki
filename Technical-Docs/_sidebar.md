@@ -7,7 +7,7 @@
 [[Loans]]  
 [[Fines]]  
 
-#### [[Taxonomies]]
+#### [[Taxonomies|taxonomies]]
 
 [[Author]]  
 [[Media Type]]  

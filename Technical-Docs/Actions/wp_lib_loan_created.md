@@ -10,7 +10,7 @@ This filter is called after the WordPress post that represents the loan has been
 `$loan_id`  
 The WordPress Post ID of the loan that has just been created.
 
-`$memer_id`  
+`$member_id`  
 The WordPress Post ID of the member for which the loan has been created.
 
 `$item`  

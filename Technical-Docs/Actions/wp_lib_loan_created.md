@@ -5,6 +5,8 @@ This action hook allows developers to perform additional actions after a [[Loan|
 ###Context
 This hook is called after the WordPress post that represents the loan has been created and after the post meta for it (start date/Item ID/Member ID/etc.) has been added. This action is called when scheduling or loaning an Item but not when giving an Item. This is because only scheduling and loaning an item involve creating a loan. When giving an Item the loan already exists. Check the [[Glossary]] to clarify what these terms mean.
 
+If this hook is called when loaning an Item the hook is called after the Loan has been scheduled but before the Item has been given. This will affect the meta values of the associated Item/Loan.
+
 ###Parameters
 
 `$loan_id`  

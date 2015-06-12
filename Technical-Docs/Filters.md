@@ -11,7 +11,7 @@ The two other reasons slowing addition of filters are:
 These filters modify data pertaining to AJAX requests from the Library Dashboard.
 
 [[wp_lib_dash_home_buttons]]  
-Allows developers to modify the buttons on the Dashboard's homepage. Can be used in conjunction with `[[wp_lib_dash_page_]]` to add a custom Dash Page with a link to it from the Dash home.
+Allows developers to modify the buttons on the Dashboard's homepage. Can be used in conjunction with [[wp_lib_dash_page_]] to add a custom Dash Page with a link to it from the Dash home.
 
 ###Settings Filters
 

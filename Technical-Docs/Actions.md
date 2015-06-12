@@ -28,6 +28,13 @@ Called when processing every Dash API requests. These handle fetching data or mo
 [[wp_lib_dash_api_]]  
 Called when processing a specific Dash API request. This plugin's [Dev Kit](https://github.com/kittsville/WP-Librarian-Dev-Kit) uses this hook to create and delete fixture data.
 
+###Library Actions
+
+Actions called when loan/returning items and other similar behaviour
+
+[[wp_lib_loan_created]]  
+Called after a [[Loan|loans]] has been created, which occurs when scheduling a loan or loaning an [[Item|items]] but not when giving an Item.
+
 ###Settings Actions
 
 Actions called when loading the settings page or processing settings updates

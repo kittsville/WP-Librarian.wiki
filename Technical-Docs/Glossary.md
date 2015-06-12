@@ -15,3 +15,5 @@ As such, this should hopefully provide a useful quick reference. If there's any 
 **Renewing** - Renewing an [[Item|items]] extends the duration of a [[Loan|loans]], allowing the [[Member|members]] to keep the Item for longer. Library admins can restrict the number of times Items can renewed via WP-Librarian's settings.
 
 **Scheduling** - The act of creating a loan to be fulfilled at a later date. A scheduled loan notes the [[Item|items]] to be loaned, the [[Member|members]] who will recieve it and the start/end dates of the loan. When within the start/end dates of the Loan, a library can then give the item to the member using the 'Give' button, which marks the Item as having left the library.
+
+**Tomorrow** - Some time in the next six months

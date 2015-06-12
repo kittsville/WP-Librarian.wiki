@@ -6,9 +6,9 @@ As such, this should hopefully provide a useful quick reference. If there's any 
 
 **Giving** - In the context of 'Giving an Item', giving refers to when a scheduled [[Loan|loans]] is fulfiled by giving the [[Item|items]] to the [[Member|members]] specified in the Loan. Internally, loaning an Item causes WP-Librarian to schedule a Loan then give the Item to the Member. The equivalent of having manually scheduled then given the Item.
 
-**[[Loans]]** - One of WP-Librarian's four custom post types. Each Loan represents a single act of a [[Member|members]] borrowing an [[Item|items]] from the library. Renewing a loan does not create a new loan but instead modifies the existing loan.
-
 **[[Items]]** - One of WP-Librarian's four custom post types. Each Item represents a single piece of media owned by the library, such as a book or CD.
+
+**[[Loans]]** - One of WP-Librarian's four custom post types. Each Loan represents a single act of a [[Member|members]] borrowing an [[Item|items]] from the library. Renewing a loan does not create a new loan but instead modifies the existing loan.
 
 **[[Members]]** - One of WP-Librarian's four custom post types. Each Member represents a single patron of the library, someone who is entitled to borrow [[Items]] from the library.
 

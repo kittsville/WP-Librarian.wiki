@@ -20,6 +20,8 @@ Badger Claw will be the third release of [[WP-Librarian Alpha|Releases#alpha-rel
 - PHP Undefined variable error when halting AJAX page loading because of an error
 - PHP Strict errors caused by the library object class using the same function name `create` as its child classes but a different scope and different parameters
 - The notification for deleted library objects listing them as plural ('Items deleted') when only single items were deleted
+- Fixed Manage Item Dashboard page only displaying 10 members to loan the Item to
+- Fixed security bug that may have allowed Items on loan to be deleted
 
 ###Planned Misc.
 - Removal of 'Placeholder' field for items marked as DVDs

@@ -3,7 +3,7 @@
 This action hook allows developers to perform additional actions after a [[Loan|loans]] has been created.
 
 ###Context
-This filter is called after the WordPress post that represents the loan has been created and after the post meta for it (start date/Item ID/Member ID/etc.) has been added. This action is called when scheduling or loaning an Item but not when giving an Item. This is because only scheduling and loaning an item involve creating a loan. When giving an Item the loan already exists. Check the [[Glossary]] to clarify what these terms mean.
+This hook is called after the WordPress post that represents the loan has been created and after the post meta for it (start date/Item ID/Member ID/etc.) has been added. This action is called when scheduling or loaning an Item but not when giving an Item. This is because only scheduling and loaning an item involve creating a loan. When giving an Item the loan already exists. Check the [[Glossary]] to clarify what these terms mean.
 
 ###Parameters
 

@@ -25,12 +25,13 @@ class My_Plugin_Class {
 	public $wp_librarian;
 	
 	public function __construct() {
-		add_action('wp_lib_herp_derp', array($this, 'getLibraryClass'));
+		add_action('wp_lib_loaded', array($this, 'getLibraryClass'));
 	}
 	
 	/**
 	 * Sets single instance of WP-Librarian as class property
 	 * @var WP_Librarian $wp_librarian Single instance of WP_Librarian
+	 */
 	public function getLibraryClass(WP_Librarian $wp_librarian) {
 		$this->wp_librarian = $wp_librarian;
 	}

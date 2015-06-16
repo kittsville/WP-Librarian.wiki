@@ -28,6 +28,13 @@ Called when processing every Dash API requests. These handle fetching data or mo
 [[wp_lib_dash_api_]]  
 Called when processing a specific Dash API request. This plugin's [Dev Kit](https://github.com/kittsville/WP-Librarian-Dev-Kit) uses this hook to create and delete fixture data.
 
+###Template Actions
+
+Actions that relate to front-end post templates
+
+[[wp_lib_display_item_meta]]  
+Call this action to display an [[Item's|Items]] meta box. This is the box you see on the front-end with ISBN/author information.
+
 ###Library Actions
 
 Actions called when loan/returning items and other similar behaviour
@@ -38,9 +45,27 @@ Called after a [[Loan|loans]] has been created, which occurs when scheduling a l
 [[wp_lib_fine_created]]  
 Called after a [[Fine|fines]] has been created, which occurs if an [[Item|items]] has been returned late and the librarian explicitly chooses to fine the [[Member|members]].
 
+###Asset Actions
+
+Actions called in relation to the handling of scripts and styles
+
+[[wp_lib_admin_enqueue_scripts]]  
+Called before WP-Librarian registers/enqueues its scripts/styles for the admin-end.
+
+[[wp_lib_enqueue_scripts]]  
+Called before WP-Librarian registers/enqueues its scripts/styles for the front-end.
+
 ###Settings Actions
 
 Actions called when loading the settings page or processing settings updates
 
 [[wp_lib_settings_page]]  
 Called when loading the plugin's settings page. This hook can be used to enqueue custom scripts/styles. Potentially to be used with a [[custom settings tab|wp_lib_settings_tabs]]
+
+###Miscellaneous Actions
+
+Actions that I can't decide how to categorise.
+
+[[wp_lib_loaded]]  
+Called very early on to give plugins access to WP-Librarian core class `WP_Librarian`.
+

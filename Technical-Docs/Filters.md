@@ -13,6 +13,18 @@ These filters modify data pertaining to AJAX requests from the Library Dashboard
 [[wp_lib_dash_home_buttons]]  
 Allows developers to modify the buttons on the Dashboard's homepage. Can be used in conjunction with [[wp_lib_dash_page_]] to add a custom Dash Page with a link to it from the Dash home.
 
+[[wp_lib_dash_page_content]]  
+Allows modification of the content of all or specific Dash pages, including those added by plugins.
+
+[[wp_lib_dash_page_title]]  
+Allows modification of the title of all or specific Dash pages, including those added by plugins. The title is what appears as a header on the Dash page e.g. Managing: Raising Steam
+
+[[wp_lib_dash_page_tab_title]]  
+Allows modification of the tab title of all or specific Dash pages, including those added by plugins. The tab title is what appears in the browse tab e.g. Managing Item #4
+
+[[wp_lib_script_vars]]  
+Allows modification of the the variables passed to Dashboard JavaScript via [wp_localize_script](https://codex.wordpress.org/Function_Reference/wp_localize_script).
+
 ###Settings Filters
 
 Filters that can modify WP-Librarian's settings page and its registered settings

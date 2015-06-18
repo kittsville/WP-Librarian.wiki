@@ -1,24 +1,24 @@
 #### Technical Docs
 
-####[[Post Types]]  
+####[[1. Post Types|Post Types]]  
 [[Items]]  
 [[Members]]  
 [[Loans]]  
 [[Fines]]  
 
-####[[Taxonomies]]  
+####[[2. Taxonomies|Taxonomies]]  
 [[Author]]  
 [[Media Type]]  
 
-####[[User Roles]]  
+####[[3. User Roles|User Roles]]  
 [[Librarian|Librarians]]  
 [[Library Admin|Library Admins]]  
 
-####[[Filters]]
+####[[4. Filters| Filters]]
 
-####[[Actions]]
+####[[5. Actions|Actions]]
 
-####[[Releases]]  
+####[[6. Releases|Releases]]  
 ##### Alpha  
 [[Fox Paw|V1 Fox Paw]]  
 [[Wolf Tail|V2 Wolf Tail]]  

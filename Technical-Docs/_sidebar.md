@@ -19,10 +19,11 @@
 ####[[5. Actions|Actions]]
 
 ####[[6. Releases|Releases]]  
-6.1 Alpha Releases  
+**6.1 Alpha Releases**  
 [[Fox Paw|V1 Fox Paw]]  
 [[Wolf Tail|V2 Wolf Tail]]  
-[[Badger Claw|V3 Badger Claw]]  
-6.2 Beta Releases  
+[[Badger Claw|V3 Badger Claw]]
+
+**6.2 Beta Releases**  
 [[Bowie|V1 Bowie]]  
 [[Wolfgun|V2 Wolfgun]]  

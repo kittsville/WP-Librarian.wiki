@@ -1,6 +1,6 @@
 Badger Claw will be the third release of [[WP-Librarian Alpha|Releases#alpha-releases]], currently planned for early/mid Summer 2015. Currently there are only some minor fixes since [[Wolf Tail|V2 Wolf Tail]], so Badger Claw will probably only come out when some notable changes have occurred. If you're interested in keeping up with development of the plugin then check out the dev branch or the issues page.
 
-Check [the Milestone](../../milestones/Alpha V3 (Badger Claw)) to see the individual issues tied to this release.
+Check [the Milestone](../milestones/Alpha V3 (Badger Claw)) to see the individual issues tied to this release.
 
 ###Planned Features
 - Sortable Admin Tables: Sort Item/Member/Loan/Fine post tables by previously unsortable columns such as item condition or loan due date.

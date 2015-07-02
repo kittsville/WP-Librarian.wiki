@@ -1,6 +1,6 @@
 ###Description
 
-This action hook allows developers to register to enqueue admin-end scripts and styles before WP-Librarian enqueues its own. For front-end styles use [[wp_lib_enqueue_scripts]].
+This action hook allows developers to enqueue admin-end scripts/styles before WP-Librarian enqueues its own. For front-end scripts use [[wp_lib_enqueue_scripts]]. To register scripts consider using [[wp_lib_register_scripts]].
 
 ###Context
 

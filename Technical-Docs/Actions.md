@@ -49,11 +49,14 @@ Called after a [[Fine|fines]] has been created, which occurs if an [[Item|items]
 
 Actions called in relation to the handling of scripts and styles
 
+[[wp_lib_register_scripts]]  
+Called after WP-Librarian has registered all its scripts/styles
+
 [[wp_lib_admin_enqueue_scripts]]  
-Called before WP-Librarian registers/enqueues its scripts/styles for the admin-end.
+Called before WP-Librarian enqueues its scripts/styles for the admin-end.
 
 [[wp_lib_enqueue_scripts]]  
-Called before WP-Librarian registers/enqueues its scripts/styles for the front-end.
+Called before WP-Librarian enqueues its scripts/styles for the front-end.
 
 ###Settings Actions
 

@@ -21,9 +21,11 @@ Check [the Milestone](../milestones/Alpha V3 (Badger Claw)) to see the individua
 - PHP Undefined index notice when viewing Dashboard tables
 - PHP Undefined variable error when halting AJAX page loading because of an error
 - PHP Strict errors caused by the library object class using the same function name `create` as its child classes but a different scope and different parameters
+- Parsing error on PHP versions 5.3 and older caused by use of array() shorthand
 - The notification for deleted library objects listing them as plural ('Items deleted') when only single items were deleted
 - Fixed Manage Item Dashboard page only displaying 10 members to loan the Item to
 - Fixed security bug that may have allowed Items on loan to be deleted
+- Fixed handling currency as a float (yes, I know)
 
 ###Planned Misc.
 - Removal of 'Placeholder' field for items marked as DVDs

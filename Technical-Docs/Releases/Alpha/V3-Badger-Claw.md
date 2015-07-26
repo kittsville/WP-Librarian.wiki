@@ -1,4 +1,4 @@
-Badger Claw will be the third release of [[WP-Librarian Alpha|Releases#alpha-releases]], currently planned for early/mid Summer 2015. Currently there are only some minor fixes since [[Wolf Tail|V2 Wolf Tail]], so Badger Claw will probably only come out when some notable changes have occurred. If you're interested in keeping up with development of the plugin then check out the dev branch or the issues page.
+Badger Claw will be the third release of [[WP-Librarian Alpha|Releases#alpha-releases]], currently planned for early/mid Summer 2015. A great deal of minor fixes have been made since [[Wolf Tail|V2 Wolf Tail]], including some which made WP-Librarian unusable on older PHP installations. Minor features have been implemented allowing for 3rd party plugins, faster page loading and improved item/member/loan/fine browsing.
 
 Check [the Milestone](../milestones/Alpha V3 (Badger Claw)) to see the individual issues tied to this release.
 

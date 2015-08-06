@@ -12,7 +12,7 @@ Name | Version | Sub-Version | Planned Release | Released
 --- | :---: | :---: | :---: | ---
 [[Fox Paw|V1-Fox-Paw]] | 0.1 | 003 | September 2014 | [December 2014](https://github.com/kittsville/WP-Librarian/releases/tag/v0.1-alpha)
 [[Wolf Tail|V2-Wolf-Tail]] | 0.2 | 008 | January 2015 | [11/01/15](https://github.com/kittsville/WP-Librarian/releases/tag/v0.2-alpha)
-[[Badger Claw|V3-Badger-Claw]] | 0.3 | N/A | Summer 2015 | [06/08/15](https://github.com/kittsville/WP-Librarian/releases/tag/v0.3-alpha)
+[[Badger Claw|V3-Badger-Claw]] | 0.3 | 009 | Summer 2015 | [06/08/15](https://github.com/kittsville/WP-Librarian/releases/tag/v0.3-alpha)
 
 ###Beta Releases
 

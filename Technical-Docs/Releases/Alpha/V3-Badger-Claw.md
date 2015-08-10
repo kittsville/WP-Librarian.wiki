@@ -4,6 +4,10 @@ The long awaited implementation of email notifications was unfortunately delayed
 
 Check [the Milestone](../milestones/Alpha V3 (Badger Claw)) to see the individual issues tied to this release.
 
+On 10/08/15 Badger Claw was hotfixed with the following changes:
+- Fixed outdated minified asset being loaded
+- Fixed JS error when a Dashboard error occurred, preventing Dash error from occurring
+
 ###Features
 - Sortable Admin Tables: Sort Item/Member/Loan/Fine post tables by previously unsortable columns such as item condition or loan due date.
 - Minified Assets: While WordPress has built in minification it's recommended that developers use minified assets for production.

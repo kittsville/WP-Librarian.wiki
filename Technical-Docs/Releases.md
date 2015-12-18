@@ -21,7 +21,7 @@ A planned series of releases to ready WP-Librarian for production release and su
 
 Name | Version | Sub-Version | Planned Release | Released
 --- | :---: | :---: | :---: | ---
-[[Bowie|V1-Bowie]] | 1.1 | N/A | Late 2015 | N/A
+[[Bowie|V1-Bowie]] | 1.1 | N/A | Early 2016 | N/A
 [[Wolfgun|V2-Wolfgun]] | 1.2 | N/A | 2016 | N/A
 
 ###Production Releases

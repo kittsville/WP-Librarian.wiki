@@ -6,6 +6,8 @@ The two other reasons slowing addition of filters are:
 - Adding new filters requires writing up a whole documentation page. I have little free time between uni work as it is to work on coding WP-Librarian so adding/documenting filters eats into that time.  
 - WP-Librarian is still in Alpha release, so many parts of it are subject to great change. I don't want to waste my time adding and documenting a filter only to then depreciate it a few months later.
 
+For running code at a specific point in execution without returning any value check out [[Actions]].
+
 ###Dashboard Filters
 
 These filters modify data pertaining to AJAX requests from the Library Dashboard.

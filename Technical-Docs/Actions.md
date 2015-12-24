@@ -6,6 +6,8 @@ The two other reasons slowing addition of actions are:
 - Adding new actions requires writing up a whole documentation page. I have little free time between uni work as it is to work on coding WP-Librarian so adding/documenting actions eats into that time.  
 - WP-Librarian is still in Alpha release, so many parts of it are subject to great change. I don't want to waste my time adding and documenting a actions only to then depreciate it a few months later.
 
+For using an event to modify a stream of data check out [[Filters]].
+
 ###Dashboard Actions
 
 Actions called from the AJAX classes, which handle loading Library Dashboard pages, performing Dash actions and Dash API requests.

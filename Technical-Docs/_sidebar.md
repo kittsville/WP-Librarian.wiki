@@ -14,7 +14,7 @@
 [[Librarian|Librarians]]  
 [[Library Admin|Library Admins]]  
 
-####[[4. Filters| Filters]]
+####[[4. Filters|Filters]]
 
 ####[[5. Actions|Actions]]
 

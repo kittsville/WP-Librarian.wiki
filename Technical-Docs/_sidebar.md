@@ -22,7 +22,8 @@
 **6.1 Alpha Releases**  
 [[Fox Paw|V1 Fox Paw]]  
 [[Wolf Tail|V2 Wolf Tail]]  
-[[Badger Claw|V3 Badger Claw]]
+[[Badger Claw|V3 Badger Claw]]  
+[[Coyote Snout|V4-Coyote-Snout]]  
 
 **6.2 Beta Releases**  
 [[Bowie|V1 Bowie]]  
